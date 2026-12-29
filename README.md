@@ -38,6 +38,8 @@ Tridera is a free reverse engineering tool for Windows. It is made for people wh
 - **Marks for guesses:** Tridera shows where it is sure and where it is guessing.
 - **Scrambled code:** puts shuffled code back in order, simplifies complicated math and removes fake conditions.
 
+![C code and instructions next to each other](side.png)
+
 ### Find your way around
 
 - Listing, flowchart, hex, strings, imports, exports, and "who uses this?" for everything.
@@ -53,6 +55,8 @@ Tridera is a free reverse engineering tool for Windows. It is made for people wh
 - **Check many files** goes through a whole folder.
 - **Story** tells step by step what the program does.
 - **Settings** lists the servers, keys and file names built into it.
+
+![The triage of a harmless test file that pretends to be suspicious](triage.png)
 
 It is a well-founded guess, not a proof. New malware that no virus scanner knows yet is often missed.
 
@@ -124,7 +128,7 @@ So always check important places in the machine code, as with every decompiler.
 
 ## Stay safe
 
-Tridera never runs a file just because you open it. Only the debugger starts programs, and it asks first. Real malware still belongs in a virtual machine without internet, because every program that reads hostile files can have mistakes. Only examine programs that you are allowed to examine.
+Tridera never runs a file just because you open it. Only the debugger starts programs, and it asks first. Real malware still belongs in a virtual machine without internet, because every program that reads hostile files can have mistakes. Only examine programs that you are allowed to examine. Please read the [disclaimer](DISCLAIMER.md) before you use Tridera.
 
 ## Limits
 
@@ -140,6 +144,8 @@ Use **Help > Report a problem** in Tridera. You see everything that is sent befo
 
 ## License
 
-Copyright Joltenheim. All rights reserved. You may use Tridera for free. You may not sell it, change it or share it as your own. The source code isn't public.
+Copyright Joltenheim. All rights reserved. Tridera is free to use under the [license](LICENSE.md): you may not sell it, publish changed versions or offer it as your own. The source code isn't public.
+
+**You use Tridera at your own risk.** It comes without any warranty, and to the fullest extent the law allows, Joltenheim is not liable for any damage. See the [disclaimer](DISCLAIMER.md).
 
 Joltenheim built Tridera with AI tools (Claude and Codex). The libraries inside it have their own licenses, listed in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
