@@ -1,4 +1,4 @@
-<img src="docs/logo.png" width="96" alt="Tridera logo">
+<img src="logo.png" width="96" alt="Tridera logo">
 
 # Tridera
 
@@ -6,7 +6,7 @@
 
 Tridera opens a program without starting it and shows you what it does. It is a disassembler, decompiler, debugger and malware triage tool for Windows.
 
-![Tridera shows a function as readable code](docs/pseudocode.png)
+![Tridera shows a function as readable code](pseudocode.png)
 
 ## What you can do with it
 
@@ -17,7 +17,7 @@ Tridera opens a program without starting it and shows you what it does. It is a 
 - **Debug, patch, compare.** Breakpoints and stepping for Windows, Linux and .NET programs, patches saved as a copy, and a plain-English list of what changed between two versions.
 - **Ask an AI.** The AI panel works with your Claude subscription or an API key. Its claims are checked against the code, and each checked claim links to the line that proves it.
 
-![A function that a virtual machine was hiding](docs/virtual-machine.png)
+![A function that a virtual machine was hiding](virtual-machine.png)
 
 ## Download
 
