@@ -21,7 +21,7 @@ Tridera opens a program without starting it and shows you what it does. It is a 
 
 ## Download
 
-This is a **free test version** for 64-bit Windows. It works until **January 28, 2027**.
+Tridera is **free** for 64-bit Windows, with no time limit.
 
 1. Open **Releases** on the right side of this page and download the zip file.
 2. Unzip it into a new folder.
@@ -59,5 +59,5 @@ Tridera never runs a file just because you open it. Only the debugger starts pro
 
 ## License
 
-Copyright Joltenheim. All rights reserved. You may use the test version for free until it ends. You may not sell it, change it or share it as your own. The source code isn't public.
+Copyright Joltenheim. All rights reserved. You may use Tridera for free. You may not sell it, change it or share it as your own. The source code isn't public. Joltenheim built Tridera with AI tools (Claude and Codex).
 The libraries inside Tridera have their own licenses, listed in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
