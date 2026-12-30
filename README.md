@@ -150,5 +150,3 @@ Copyright Joltenheim. All rights reserved. Tridera is free to use under the [lic
 
 Joltenheim built Tridera with AI tools (Claude and Codex). The libraries inside it have their own licenses, listed in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
-
-**Built by Joltenheim with the help of Claude**
