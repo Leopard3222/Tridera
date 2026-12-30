@@ -149,3 +149,6 @@ Copyright Joltenheim. All rights reserved. Tridera is free to use under the [lic
 **You use Tridera at your own risk.** It comes without any warranty, and to the fullest extent the law allows, Joltenheim is not liable for any damage. See the [disclaimer](DISCLAIMER.md).
 
 Joltenheim built Tridera with AI tools (Claude and Codex). The libraries inside it have their own licenses, listed in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+
+
+**Built by Joltenheim with the help of Claude**
