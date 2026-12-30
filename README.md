@@ -120,9 +120,6 @@ It is a well-founded guess, not a proof. New malware that no virus scanner knows
 | Ctrl+Alt+M | Check many files |
 | Ctrl+Shift+P | Find any command |
 
-## How good is the decompiler?
-
-We compared the C code with the real source code on 45,123 functions from 94 open-source projects. The flow of the code matched **exactly** in 56.7 % of them. The free decompiler Kuna 1.0 reached 53.8 % on the same functions. On the public DecBench test, by our own scoring, Kuna is ahead: 118 of 250 against 105.
 
 So always check important places in the machine code, as with every decompiler.
 
